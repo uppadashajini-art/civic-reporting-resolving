@@ -1,0 +1,146 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #c5e2e2;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+.roletoggle button, .buttons button {
+  padding: 12px 25px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  transition: 0.3s;
+}
+
+.roletoggle button:hover, .buttons button:hover {
+  background-color: #45a049;
+}
+
+.rforsignin,
+.rforlogin,
+.aforsignin,
+.aforlogin,
+.complaintform,
+.admin-complaints {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-out;
+  margin: 20px auto;
+  padding: 20px;
+  width: 400px;
+  border-radius: 12px;
+  background-color: #b3d2ae;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.rforsignin.active,
+.rforlogin.active,
+.aforsignin.active,
+.aforlogin.active,
+.complaintform.active,
+.admin-complaints.active {
+  max-height: 1500px;
+}
+
+label {
+  font-weight: bold;
+  margin: 8px 0 4px;
+  display: block;
+  color: #2c3e50;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+#complaint-success {
+  margin-top: 10px;
+  font-weight: bold;
+  color: darkblue;
+}
+
+/* Admin Complaint List */
+.admin-complaints ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.admin-complaints li {
+  background: #ecf7ec;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  font-size: 14px;
+}
+
+.admin-complaints li b {
+  color: #2c3e50;
+}
+
+.admin-complaints img {
+  display: block;
+  margin-top: 5px;
+  border-radius: 6px;
+}
+.admin-complaints button {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.admin-complaints button:hover {
+  opacity: 0.8;
+}
+
+
+
+
+
+
+
+
